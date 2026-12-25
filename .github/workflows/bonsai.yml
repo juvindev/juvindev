@@ -2,3 +2,22 @@ name: Grow bonsai
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    paths:
+      - '.github/workflows/bonsai.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: egorthinks/git-bonsai@v1
+        with:
+          season: auto
+      - name: Verify the README animation
+        run: test -s output/bonsai.gif
