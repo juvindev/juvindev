@@ -1,0 +1,4 @@
+name: Grow bonsai
+
+on:
+  workflow_dispatch:
