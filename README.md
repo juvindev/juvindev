@@ -28,6 +28,14 @@ I'm Julia, based in Vienna and interested in the intersection of software engine
 
 <img src="https://skillicons.dev/icons?i=cpp,arduino" height="36"/>
 
+## Currently reading
+
+<!-- READING:START -->
+
+![Books read this year and last year across all genres](https://raw.githubusercontent.com/juvindev/my-reading-stats/main/output/reading-stats.svg)
+
+<!-- READING:END -->
+
 ## Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/stepjuju/)
