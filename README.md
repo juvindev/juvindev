@@ -28,7 +28,6 @@ I'm Julia, based in Vienna and interested in the intersection of software engine
 
 <img src="https://skillicons.dev/icons?i=cpp,arduino" height="36"/>
 
-## Currently reading
 
 <!-- READING:START -->
 
