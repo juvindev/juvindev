@@ -1,0 +1,47 @@
+name: Sync reading section
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 10 * * 1"
+      timezone: Europe/Vienna
+permissions:
+  contents: write
+concurrency: profile-reading
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Fetch public reading section
+        run: |
+          curl --fail --silent --show-error --retry 3 --max-time 30 \
+            https://raw.githubusercontent.com/juvindev/my-reading-stats/main/output/reading.md \
+            -o "$RUNNER_TEMP/reading.md"
+      - name: Update only the marked section
+        run: |
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+
+          start, end = "<!-- READING:START -->", "<!-- READING:END -->"
+          profile = Path("README.md")
+          source = profile.read_text(encoding="utf-8")
+          section = (Path(os.environ["RUNNER_TEMP"]) / "reading.md").read_text(encoding="utf-8").strip()
+          if source.count(start) != 1 or source.count(end) != 1 or source.index(start) >= source.index(end):
+              raise SystemExit("Expected one ordered pair of reading markers in README.md")
+          if start in section or end in section or section.count("](./reading-stats.svg)") != 1:
+              raise SystemExit("Unexpected reading.md content. Leaving README unchanged.")
+          base = "https://raw.githubusercontent.com/juvindev/my-reading-stats/main/"
+          section = section.replace("](./reading-stats.svg)", f"]({base}output/reading-stats.svg)")
+          section = section.replace('src="../assets/', f'src="{base}assets/')
+          updated = source.split(start)[0] + start + "\n\n" + section + "\n\n" + end + source.split(end)[1]
+          profile.write_text(updated, encoding="utf-8")
+          PY
+      - name: Save profile changes
+        run: |
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update reading section" -- README.md
+          git push
