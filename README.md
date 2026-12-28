@@ -44,3 +44,9 @@ I'm Julia, based in Vienna and interested in the intersection of software engine
 ## Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/stepjuju/)
+
+## Credits
+
+[![grown with git-bonsai](https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f)](https://github.com/egorthinks/git-bonsai)
+
+I built the bookshelf and reading stats for this profile. [View the source on GitHub](https://github.com/juvindev/my-reading-stats).
