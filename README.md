@@ -16,7 +16,7 @@ I'm Julia, based in Vienna and interested in the intersection of software engine
 
 **Backend & Frontend**
 
-<img src="https://skillicons.dev/icons?i=fastapi,django,spring,react,vite" height="36"/>
+<img src="https://skillicons.dev/icons?i=fastapi,django,react,vite" height="36"/>
 
 **Databases & Tools**
 
@@ -26,7 +26,7 @@ I'm Julia, based in Vienna and interested in the intersection of software engine
 
 ## Currently learning
 
-<img src="https://skillicons.dev/icons?i=cpp,arduino" height="36"/>
+<img src="https://skillicons.dev/icons?i=spring,cpp,arduino" height="36"/>
 
 
 <!-- READING:START -->
