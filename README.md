@@ -12,7 +12,7 @@ I'm Julia, based in Vienna and interested in the intersection of software engine
 
 **AI & Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="36"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="36" alt="PyTorch, TensorFlow, and scikit-learn"/> <img src="https://raw.githubusercontent.com/MadsMunkNielsen/skill-icons/0642b74fd41e63f56f6d0cbeaa237f8d9b7075bb/icons/HuggingFace-Dark.svg" height="36" width="36" alt="Hugging Face"/>
 
 **Backend & Frontend**
 
@@ -20,14 +20,13 @@ I'm Julia, based in Vienna and interested in the intersection of software engine
 
 **Databases & Tools**
 
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,git,github,vscode" height="36"/>
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,git,github" height="36" alt="PostgreSQL, SQLite, Docker, Git, GitHub"/>
 
 <br clear="right"/>
 
 ## Currently learning
 
-<img src="https://skillicons.dev/icons?i=spring,cpp,arduino" height="36"/>
-
+<img src="https://skillicons.dev/icons?i=spring,maven,cpp,arduino" height="36" alt="Spring, Maven, C++, and Arduino"/>
 
 <!-- READING:START -->
 
